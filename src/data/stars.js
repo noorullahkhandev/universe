@@ -1,0 +1,22 @@
+import { media } from './media.js';
+
+export const stars = [
+  { id: 'sun', name: 'The Sun', type: 'G-type main-sequence', temperature: 'About 5,500°C surface', distance: '0 light-years', size: '1 solar radius', brightness: 'Apparent magnitude -26.7', color: '#f6c573', image: media.sun, description: 'Our closest star turns hydrogen into helium in its core, providing the energy that sustains life on Earth.' },
+  { id: 'sirius', name: 'Sirius', type: 'A-type main-sequence', temperature: 'About 9,900 K', distance: '8.6 light-years', size: 'About 1.7 solar radii', brightness: 'Apparent magnitude -1.46', color: '#c3ddff', image: media.sun, description: 'The brightest star in Earth\'s night sky is actually part of a binary system with a faint white-dwarf companion.' },
+  { id: 'betelgeuse', name: 'Betelgeuse', type: 'Red supergiant', temperature: 'About 3,500 K', distance: 'Roughly 550 light-years*', size: 'Hundreds of solar radii*', brightness: 'Variable', color: '#e4865e', image: media.sun, description: 'This evolving red supergiant in Orion changes in brightness. Its distance and size remain estimates.' },
+  { id: 'polaris', name: 'Polaris', type: 'Yellow supergiant / Cepheid', temperature: 'About 6,000 K', distance: 'About 430 light-years', size: 'About 46 solar radii', brightness: 'Apparent magnitude ~2', color: '#ffe8bb', image: media.sun, description: 'Polaris lies close to the north celestial pole, so it appears nearly stationary in northern skies.' },
+  { id: 'proxima-centauri', name: 'Proxima Centauri', type: 'Red dwarf', temperature: 'About 3,000 K', distance: '4.24 light-years', size: 'About 0.15 solar radii', brightness: 'Too faint for the naked eye', color: '#ea8066', image: media.sun, description: 'The nearest known star beyond the Sun is a small red dwarf with at least one confirmed planet.' },
+  { id: 'vega', name: 'Vega', type: 'A-type main-sequence', temperature: 'About 9,600 K', distance: 'About 25 light-years', size: 'About 2.4 solar radii', brightness: 'Apparent magnitude ~0.03', color: '#c6dcff', image: media.sun, description: 'A brilliant star in Lyra and one of the three stars of the Summer Triangle.' },
+  { id: 'rigel', name: 'Rigel', type: 'Blue supergiant', temperature: 'About 12,000 K', distance: 'Roughly 860 light-years', size: 'Roughly 75 solar radii', brightness: 'Apparent magnitude ~0.13', color: '#aac9ff', image: media.sun, description: 'A luminous blue-white star marking the foot of Orion; it is part of a multiple-star system.' },
+];
+
+export const starStages = [
+  { id: 'formation', name: 'Star Formation', subtitle: 'The beginning', description: 'Gravity gathers gas and dust inside a cold molecular cloud. Dense regions collapse to form the seeds of new stars.', color: '#8dc7e7' },
+  { id: 'protostar', name: 'Protostar', subtitle: 'Taking shape', description: 'A young, contracting object heats up as material falls inward. It is not yet powered by sustained hydrogen fusion.', color: '#d4a3de' },
+  { id: 'main-sequence', name: 'Main Sequence', subtitle: 'A long-lived balance', description: 'Hydrogen fusion in the core balances gravity. Our Sun is in this stable phase, which lasts billions of years for Sun-like stars.', color: '#f9d188' },
+  { id: 'red-giant', name: 'Red Giant', subtitle: 'Expanding outward', description: 'As core hydrogen runs low, a Sun-like star expands and cools at its surface. Massive stars instead become supergiants.', color: '#e88669' },
+  { id: 'supernova', name: 'Supernova', subtitle: 'A massive ending', description: 'Some massive stars end in an explosive core collapse. Sun-like stars do not undergo this type of supernova.', color: '#e9a1aa' },
+  { id: 'white-dwarf', name: 'White Dwarf', subtitle: 'A compact remnant', description: 'A Sun-like star sheds its outer layers, leaving a hot, dense core that gradually cools.', color: '#c4e2ff' },
+  { id: 'neutron-star', name: 'Neutron Star', subtitle: 'A crushed core', description: 'If a massive star\'s collapsing core is not too massive, it can become a tiny, incredibly dense neutron star.', color: '#b8c5ff' },
+  { id: 'black-hole', name: 'Black Hole', subtitle: 'Gravity wins', description: 'The most massive stellar cores can collapse so far that an event horizon forms. The outcome depends on the star\'s mass.', color: '#f1bb8e' },
+];

@@ -1,0 +1,18 @@
+import { media } from './media.js';
+
+export const galaxyTypes = [
+  { id: 'spiral', name: 'Spiral', description: 'A rotating disk with arms of stars, gas, and dust surrounding a central bulge. Our Milky Way is a barred spiral.' },
+  { id: 'elliptical', name: 'Elliptical', description: 'A smooth, rounded or elongated collection of stars with relatively little cool gas and less new star formation.' },
+  { id: 'irregular', name: 'Irregular', description: 'A galaxy without a clear spiral or elliptical shape, sometimes shaped by gravitational interactions.' },
+  { id: 'lenticular', name: 'Lenticular', description: 'A disk-like galaxy with a central bulge but little visible spiral structure, between spirals and ellipticals in appearance.' },
+];
+
+export const galaxies = [
+  { id: 'milky-way', name: 'Milky Way', type: 'Spiral', distance: 'Our home galaxy', size: 'Roughly 100,000 light-years across', stars: 'Roughly 100-400 billion', image: media.galaxy, description: 'A barred spiral galaxy that contains the Sun and all the stars we see individually at night.', fact: 'Our solar system takes roughly 230 million years to orbit its center.' },
+  { id: 'andromeda', name: 'Andromeda Galaxy', type: 'Spiral', distance: 'About 2.5 million light-years', size: 'Roughly 220,000 light-years across', stars: 'Around a trillion (estimate)', image: media.galaxy, description: 'The nearest large galaxy to the Milky Way, visible as a faint fuzzy patch under dark skies.', fact: 'Andromeda and the Milky Way are moving toward a distant future merger.' },
+  { id: 'triangulum', name: 'Triangulum Galaxy', type: 'Spiral', distance: 'About 2.7 million light-years', size: 'About 60,000 light-years across', stars: 'Tens of billions (estimate)', image: media.galaxy, description: 'A smaller spiral member of the Local Group with many active star-forming regions.', fact: 'Triangulum is one of the most distant objects sometimes visible to the unaided eye in exceptionally dark skies.' },
+  { id: 'large-magellanic-cloud', name: 'Large Magellanic Cloud', type: 'Irregular', distance: 'About 163,000 light-years', size: 'About 14,000 light-years across', stars: 'Tens of billions (estimate)', image: media.nebula, description: 'A satellite galaxy of the Milky Way visible from the Southern Hemisphere.', fact: 'It contains the Tarantula Nebula, an enormous star-forming region.' },
+  { id: 'small-magellanic-cloud', name: 'Small Magellanic Cloud', type: 'Irregular', distance: 'About 200,000 light-years', size: 'About 7,000 light-years across', stars: 'Billions (estimate)', image: media.nebula, description: 'A smaller nearby companion galaxy whose shape has been affected by gravitational interactions.', fact: 'It is one of the Milky Way\'s closest galactic neighbors.' },
+  { id: 'm87', name: 'Messier 87', type: 'Elliptical', distance: 'About 55 million light-years', size: 'Roughly 120,000 light-years across', stars: 'Trillions (estimate)', image: media.galaxy, description: 'A giant elliptical galaxy in the Virgo Cluster with an active central black hole.', fact: 'The Event Horizon Telescope released the first black hole image from M87 in 2019.' },
+  { id: 'ngc-3115', name: 'NGC 3115', type: 'Lenticular', distance: 'About 32 million light-years', size: 'Roughly 90,000 light-years across', stars: 'Not well constrained', image: media.galaxy, description: 'Also called the Spindle Galaxy, a nearby example of a lenticular system with a bright central bulge.', fact: 'Seen almost edge-on, its disk has little obvious spiral structure.' },
+];

@@ -1,0 +1,18 @@
+import { media } from './media.js';
+
+const moonImage = (filename) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(filename)}?width=700`;
+
+export const moons = [
+  { id: 'the-moon', name: "Earth's Moon", parent: 'Earth', diameter: '3,475 km', discovery: 'Known since prehistory', image: media.moon, description: 'Our nearest celestial neighbor shapes the tides and preserves a record of early solar-system history.', fact: 'The same side generally faces Earth because the Moon is tidally locked.' },
+  { id: 'europa', name: 'Europa', parent: 'Jupiter', diameter: '3,122 km', discovery: '1610, Galileo Galilei', image: moonImage('Europa-moon.jpg'), description: 'An icy moon whose fractured shell likely hides a global liquid-water ocean.', fact: 'Its subsurface ocean makes Europa an important target in the search for habitable environments.' },
+  { id: 'ganymede', name: 'Ganymede', parent: 'Jupiter', diameter: '5,268 km', discovery: '1610, Galileo Galilei', image: moonImage('Ganymede, moon of Jupiter, NASA.jpg'), description: 'The largest moon in the solar system, larger in diameter than Mercury.', fact: 'Ganymede is the only moon known to generate its own magnetic field.' },
+  { id: 'callisto', name: 'Callisto', parent: 'Jupiter', diameter: '4,821 km', discovery: '1610, Galileo Galilei', image: moonImage('Callisto, moon of Jupiter, NASA.jpg'), description: 'A dark, ancient world covered in impact craters.', fact: 'Its heavily cratered surface records billions of years of impacts.' },
+  { id: 'io', name: 'Io', parent: 'Jupiter', diameter: '3,643 km', discovery: '1610, Galileo Galilei', image: moonImage('Io (Jupiter moon) PIA02308 (with starfield).jpg'), description: 'A colorful volcanic moon heated by tidal forces from Jupiter and its neighboring moons.', fact: 'Io is the most volcanically active world in the solar system.' },
+  { id: 'titan', name: 'Titan', parent: 'Saturn', diameter: '5,150 km', discovery: '1655, Christiaan Huygens', image: moonImage('Titan globe.jpg'), description: 'A hazy moon with a thick nitrogen atmosphere and liquid hydrocarbon lakes.', fact: 'Titan is the only moon with stable liquids observed on its surface.' },
+  { id: 'enceladus', name: 'Enceladus', parent: 'Saturn', diameter: '504 km', discovery: '1789, William Herschel', image: moonImage('Enceladusstripes cassini.jpg'), description: 'A small ice-covered moon that sprays particles from its subsurface ocean into space.', fact: 'Cassini flew through its plumes and detected water, salts, and organic compounds.' },
+  { id: 'triton', name: 'Triton', parent: 'Neptune', diameter: '2,707 km', discovery: '1846, William Lassell', image: moonImage('Triton (moon).jpg'), description: 'Neptune\'s largest moon travels in a backward orbit and has active nitrogen geysers.', fact: 'Its retrograde orbit suggests Triton was captured by Neptune.' },
+  { id: 'phobos', name: 'Phobos', parent: 'Mars', diameter: 'About 22 km', discovery: '1877, Asaph Hall', image: moonImage('Phobos moon (large).jpg'), description: 'The larger of Mars\'s two tiny, irregularly shaped moons.', fact: 'Phobos orbits Mars in less than eight hours and is slowly moving inward.' },
+  { id: 'deimos', name: 'Deimos', parent: 'Mars', diameter: 'About 12 km', discovery: '1877, Asaph Hall', image: moonImage('NASA-Deimos-MarsMoon-20090221.jpg'), description: 'A small, dark moon that orbits farther from Mars than Phobos.', fact: 'Deimos takes about 30 hours to orbit Mars.' },
+];
+
+export const moonParents = ['All', 'Earth', 'Jupiter', 'Saturn', 'Neptune', 'Mars'];
