@@ -19,7 +19,7 @@ export default function Footer() {
         {columns.map((column) => <div className="footer-column" key={column.title}><h3>{column.title}</h3>{column.links.map(([label, href]) => <Link key={href} to={href}>{label}</Link>)}</div>)}
         <div className="footer-column footer-social"><h3>Social</h3><a href="https://www.instagram.com/nasa/" target="_blank" rel="noreferrer">NASA Instagram <ArrowUpRight size={13} /></a><a href="https://www.youtube.com/@NASA" target="_blank" rel="noreferrer">NASA YouTube <ArrowUpRight size={13} /></a><a href="https://www.instagram.com/europeanspaceagency/" target="_blank" rel="noreferrer">ESA Instagram <ArrowUpRight size={13} /></a><p>Follow real space science.</p></div>
       </div>
-      <div className="container footer-bottom"><span>© 2026 UNIVERSE. Explore beyond the ordinary.</span><Link to="/">Back to the beginning <ArrowRight size={14} /></Link></div>
+      <div className="container footer-bottom"><span>© 2027 UNIVERSE. Created by NOORULLAH. Explore beyond the ordinary.</span><Link to="/">Back to the beginning <ArrowRight size={14} /></Link></div>
     </footer>
   );
 }

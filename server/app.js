@@ -66,13 +66,26 @@ app.use('/api', contentRoutes, communityRoutes, integrationRoutes);
 app.use('/api', (req, res, next) => next(new ApiError(404, 'ROUTE_NOT_FOUND', 'API route not found.')));
 
 const distDir = resolve(dirname(fileURLToPath(import.meta.url)), '../dist');
-app.use(express.static(distDir, { index: false, maxAge: config.production ? '1h' : 0 }));
-app.use((req, res, next) => {
-  if (req.method === 'GET' && req.accepts('html') && existsSync(join(distDir, 'index.html'))) {
-    return res.sendFile(join(distDir, 'index.html'));
-  }
-  next(new ApiError(404, 'NOT_FOUND', 'Page not found.'));
-});
+
+if (process.env.VERCEL !== '1') {
+  app.use(express.static(distDir, {
+    index: false,
+    maxAge: config.production ? '1h' : 0,
+  }));
+
+  app.use((req, res, next) => {
+    if (
+      req.method === 'GET' &&
+      req.accepts('html') &&
+      existsSync(join(distDir, 'index.html'))
+    ) {
+      return res.sendFile(join(distDir, 'index.html'));
+    }
+
+    next(new ApiError(404, 'NOT_FOUND', 'Page not found.'));
+  });
+}
+
 app.use(errorHandler);
 
 export default app;
